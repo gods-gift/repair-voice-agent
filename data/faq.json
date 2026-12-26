@@ -1,0 +1,12 @@
+[
+  {"id": "visit-charge", "text": "What is the visit charge? The visit and inspection charge is 299 rupees. It is payable even if you decide not to repair."},
+  {"id": "ac-service", "text": "What does AC servicing cost? A standard AC service (cleaning, no parts) costs 599 rupees per unit."},
+  {"id": "washer-service", "text": "What does washing machine cleaning cost? Drum cleaning for a washing machine costs 449 rupees."},
+  {"id": "payment", "text": "How can I pay? You can pay by cash, UPI or card after the visit."},
+  {"id": "warranty", "text": "Is there a warranty? Our repair work has a 30 day warranty. Spare parts carry the manufacturer's warranty."},
+  {"id": "hours", "text": "What are your working hours? Technicians visit from 9 am to 1 pm and from 2 pm to 6 pm, Monday to Saturday."},
+  {"id": "duration", "text": "How long does a visit take? Most visits take 45 to 90 minutes."},
+  {"id": "id-proof", "text": "How do I know the technician is genuine? Every technician carries a company photo ID card. Please ask to see it."},
+  {"id": "brands", "text": "Which brands and appliances do you repair? We repair ACs, washing machines, refrigerators, microwaves, geysers and water purifiers of all major brands."},
+  {"id": "cancel-fee", "text": "Is there a cancellation fee? Cancelling before the technician leaves for your home is free."}
+]

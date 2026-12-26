@@ -1,0 +1,30 @@
+{"group": "tuning", "text": "The fridge is making ice everywhere. We are next to the water tank. 5 pm would be good.", "want": {"intent": "details", "problem": true, "landmark": true, "time": "16-18"}}
+{"group": "tuning", "text": "वॉशिंग मशीन से पानी टपक रहा है, सरकारी स्कूल के सामने, दोपहर 3 बजे आइए", "want": {"intent": "details", "problem": true, "landmark": true, "time": "14-16"}}
+{"group": "tuning", "text": "AC thanda nahi kar raha, Ganesh mandir ke paas, same time theek hai", "want": {"intent": "details", "problem": true, "landmark": true, "time": "09-11"}}
+{"group": "tuning", "text": "सुबह या शाम, पक्का नहीं है", "want": {"intent": "details", "problem": false, "landmark": false, "time": "vague"}}
+{"group": "tuning", "text": "Can I pay by UPI?", "want": {"intent": "question", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "tuning", "text": "वारंटी कितने दिन की है?", "want": {"intent": "question", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "tuning", "text": "Sorry, I have to go out tomorrow", "want": {"intent": "not_home", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "tuning", "text": "अब ज़रूरत नहीं है, विज़िट कैंसिल कर दीजिए", "want": {"intent": "cancel", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "tuning", "text": "Kal nahi, parso aa jaiye", "want": {"intent": "details", "problem": false, "landmark": false, "time": "other_day"}}
+{"group": "tuning", "text": "Geyser trips the switch. House is behind the HP petrol pump.", "want": {"intent": "details", "problem": true, "landmark": true, "time": "not_said"}}
+{"group": "tuning", "text": "The geyser takes two hours to warm up. Look for the blue gate beside Apollo pharmacy. 10 am is good.", "want": {"intent": "details", "problem": true, "landmark": true, "time": "09-11"}}
+{"group": "tuning", "text": "एसी से अजीब आवाज़ आ रही है, रेलवे स्टेशन के पास रहता हूँ, शाम 5 बजे आ जाइए", "want": {"intent": "details", "problem": true, "landmark": true, "time": "16-18"}}
+{"group": "tuning", "text": "Microwave start hi nahi ho raha, SBI bank ke saamne", "want": {"intent": "details", "problem": true, "landmark": true, "time": "not_said"}}
+{"group": "tuning", "text": "Any time in the morning I guess", "want": {"intent": "details", "problem": false, "landmark": false, "time": "vague"}}
+{"group": "tuning", "text": "Do you repair LG refrigerators?", "want": {"intent": "question", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "tuning", "text": "टेक्नीशियन के पास आईडी कार्ड होगा क्या?", "want": {"intent": "question", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "tuning", "text": "Nobody will be at home tomorrow", "want": {"intent": "not_home", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "tuning", "text": "I already got it repaired, no need to come", "want": {"intent": "cancel", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "tuning", "text": "अगले हफ्ते आ सकते हैं क्या?", "want": {"intent": "details", "problem": false, "landmark": false, "time": "other_day"}}
+{"group": "tuning", "text": "12 baje theek rahega", "want": {"intent": "details", "problem": false, "landmark": false, "time": "11-13"}}
+{"group": "held out", "text": "The fridge light works but food is getting spoiled. Near Lal Chowk. 11 am.", "want": {"intent": "details", "problem": true, "landmark": true, "time": "11-13"}}
+{"group": "held out", "text": "वॉशिंग मशीन घूम नहीं रही, पुरानी मस्जिद के पीछे, चार बजे आइए", "want": {"intent": "details", "problem": true, "landmark": true, "time": "16-18"}}
+{"group": "held out", "text": "RO se paani bahut dheere aa raha hai, bus stand ke saamne, usi time aa jao", "want": {"intent": "details", "problem": true, "landmark": true, "time": "09-11"}}
+{"group": "held out", "text": "Let me check with my wife, maybe afternoon", "want": {"intent": "details", "problem": false, "landmark": false, "time": "vague"}}
+{"group": "held out", "text": "How long will the technician take?", "want": {"intent": "question", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "held out", "text": "क्या कार्ड से पेमेंट हो जाएगा?", "want": {"intent": "question", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "held out", "text": "We are travelling, the house will be locked", "want": {"intent": "not_home", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "held out", "text": "Rehne dijiye, humne naya le liya", "want": {"intent": "cancel", "problem": false, "landmark": false, "time": "not_said"}}
+{"group": "held out", "text": "AC remote is not working, please come on Monday", "want": {"intent": "details", "problem": true, "landmark": false, "time": "other_day"}}
+{"group": "held out", "text": "Door of the microwave does not close", "want": {"intent": "details", "problem": true, "landmark": false, "time": "not_said"}}

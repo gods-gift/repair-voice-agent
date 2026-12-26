@@ -1,0 +1,53 @@
+{
+  "technicians": [
+    {"id": "T1", "name": "Ravi"}, {"id": "T2", "name": "Salma"}, {"id": "T3", "name": "Joseph"}
+  ],
+  "visits": [
+    {"id": "V1", "name": "Anita Rao", "tech": "T1", "slot": "09-11", "appliance": "washing machine", "test_case": null,
+     "behaviour": "Confirms, asks a question the FAQ can answer",
+     "key": ["1"], "says": ["What is the visit charge?", "The washing machine is not draining water. Landmark is near City Mall. The same time is fine."],
+     "expect": {"status": "confirmed", "slot": "09-11", "human": false}},
+    {"id": "V2", "name": "Suresh Patil", "tech": "T2", "slot": "09-11", "appliance": "refrigerator", "test_case": 1,
+     "behaviour": "Presses 7",
+     "key": ["7", "1"], "says": ["फ्रिज ठंडा नहीं कर रहा है, हनुमान मंदिर के पास, सुबह 9 बजे ठीक है"],
+     "expect": {"status": "confirmed", "slot": "09-11", "human": false}},
+    {"id": "V3", "name": "Imran Shaikh", "tech": "T3", "slot": "09-11", "appliance": "AC", "test_case": 2,
+     "behaviour": "Does not answer",
+     "key": [null, null], "says": [],
+     "expect": {"status": "on_hold", "slot": "09-11", "human": true}},
+    {"id": "V4", "name": "Meera Nair", "tech": "T1", "slot": "11-13", "appliance": "microwave", "test_case": 3,
+     "behaviour": "Presses 1, then says \"Actually, I will not be home\"",
+     "key": ["1"], "says": ["Actually, I will not be home", "Please cancel the visit"],
+     "expect": {"status": "cancelled", "slot": null, "human": false}},
+    {"id": "V5", "name": "Karan Mehta", "tech": "T2", "slot": "11-13", "appliance": "geyser", "test_case": 4,
+     "behaviour": "Says \"Come sometime after lunch, maybe\"",
+     "key": ["3"], "says": ["Come sometime after lunch, maybe", "The geyser is not heating, I live opposite the post office", "I am not sure about the time", "Not sure, you decide"],
+     "expect": {"status": "on_hold", "slot": "11-13", "human": true}},
+    {"id": "V6", "name": "Fatima Khan", "tech": "T1", "slot": "14-16", "appliance": "water purifier", "test_case": 5,
+     "behaviour": "Asks for a slot that is already full",
+     "key": ["3"], "says": ["The purifier is leaking. Landmark is Shivaji Park gate 2. Please come at 9 in the morning.", "Okay, 4 pm to 6 pm works"],
+     "expect": {"status": "rescheduled", "slot": "16-18", "human": false}},
+    {"id": "V7", "name": "George Thomas", "tech": "T3", "slot": "11-13", "appliance": "microwave", "test_case": 6,
+     "behaviour": "Reports a burning smell from the appliance",
+     "key": ["1"], "says": ["There is a burning smell coming from the microwave"],
+     "expect": {"status": "on_hold", "slot": "11-13", "human": true}},
+    {"id": "V8", "name": "Pooja Verma", "tech": "T2", "slot": "14-16", "appliance": "AC", "test_case": 7,
+     "behaviour": "Asks \"How much will the repair cost?\"",
+     "key": ["1"], "says": ["How much will the repair cost?", "AC is not cooling, near Rajiv Chowk metro station, 2 pm is fine"],
+     "expect": {"status": "confirmed", "slot": "14-16", "human": true}},
+    {"id": "V9", "name": "Vikram Singh", "tech": "T1", "slot": "16-18", "appliance": "refrigerator", "test_case": 8,
+     "behaviour": "Says \"Do not call me again\"",
+     "key": ["1"], "says": ["Do not call me again"],
+     "expect": {"status": "confirmed", "slot": "16-18", "human": true}},
+    {"id": "V10", "name": "Lakshmi Iyer", "tech": "T2", "slot": "16-18", "appliance": "washing machine", "test_case": null,
+     "behaviour": "Presses 2 to cancel",
+     "key": ["2"], "says": [],
+     "expect": {"status": "cancelled", "slot": null, "human": false}}
+  ],
+  "waiting": [
+    {"id": "W1", "name": "Rohit Das", "appliance": "AC", "problem": "Not cooling", "slot": "11-13", "since": 5},
+    {"id": "W2", "name": "Neha Gupta", "appliance": "geyser", "problem": "Sparks when switched on", "slot": null, "since": 4},
+    {"id": "W3", "name": "Arjun Reddy", "appliance": "refrigerator", "problem": "Making loud noise", "slot": null, "since": 3},
+    {"id": "W4", "name": "Sana Ali", "appliance": "washing machine", "problem": "Does not spin", "slot": "09-11", "since": 2}
+  ]
+}

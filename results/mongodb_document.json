@@ -1,0 +1,43 @@
+{
+  "_id": "6b2fd519d7de3dae97935214",
+  "visit_id": "V2",
+  "customer": "Suresh Patil",
+  "outcome": "confirmed",
+  "reason": "Customer confirmed the booked time",
+  "human_kind": null,
+  "extracted": {
+    "problem": "Fridge is not cooling",
+    "landmark": "near Hanuman Mandir",
+    "slot": "09-11"
+  },
+  "transcript": [
+    {
+      "agent": "Hello Suresh Patil, this is the repair service about your refrigerator visit tomorrow, 9 to 11 am. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      "customer_key": "7"
+    },
+    {
+      "agent": "Sorry, that is not a valid choice."
+    },
+    {
+      "agent": "Hello Suresh Patil, this is the repair service about your refrigerator visit tomorrow, 9 to 11 am. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      "customer_key": "1"
+    },
+    {
+      "agent": "Thank you, your visit is confirmed."
+    },
+    {
+      "agent": "Please tell me what is wrong with the appliance, and a landmark near your home. Tell me too if you prefer another time."
+    },
+    {
+      "customer": "फ्रिज ठंडा नहीं कर रहा है, हनुमान मंदिर के पास, सुबह 9 बजे ठीक है"
+    },
+    {
+      "agent": "Done. Our technician will come tomorrow, 9 to 11 am. Thank you."
+    }
+  ],
+  "saved_at": "2026-12-26 14:54:17.824000"
+}

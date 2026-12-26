@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-ollama
+langsmith
+psycopg[binary]
+pymongo
+fastembed
+numpy
+python-dotenv
+pytest
