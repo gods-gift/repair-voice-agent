@@ -6,6 +6,7 @@ It calls each customer booked for tomorrow, confirms the visit, collects the det
 - [Integration design](docs/integration.md)
 - [Results for the 8 test cases](results/test_cases.md), [all calls](results/calls.md) and [the schedule](results/schedule.md)
 - [10 fine-tuning samples](data/finetune_samples.jsonl)
+- LangSmith traces: [a successful call](https://aws.smith.langchain.com/public/bd357a98-322f-4105-ad75-f8747ef4fdcc/r) and [a failed model call](https://aws.smith.langchain.com/public/4f0c81dc-7807-4a9a-a5fe-ad5c1479fc00/r), where the call goes to a human
 
 ## Set up
 
@@ -25,7 +26,7 @@ python run_demo.py
 | `python -m scripts.call_me V1` | You play the customer |
 | `python -m pytest` | Tests that do not need the model |
 | `python -m scripts.check_extraction` | Measures how well the model reads replies |
-| `python -m scripts.make_traces --share` | The two LangSmith traces (needs a key in `.env`) |
+| `python -m scripts.make_traces --share` | The two LangSmith traces (needs a key in `.env`; if your account is outside the default US region, set `LANGSMITH_ENDPOINT` too) |
 
 No Docker? `python -m scripts.local_db start` runs both databases from a conda folder. Create it with `conda create -p .env_local -c conda-forge python=3.12 postgresql=17 mongodb`.
 
