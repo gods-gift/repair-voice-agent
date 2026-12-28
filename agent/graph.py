@@ -82,7 +82,9 @@ def build_call_graph(store, brain):
         details = dict(state.get("details") or {})
         turns = state.get("turns", 0)
         if turns >= MAX_TURNS:
-            return {"next": "human", "human_kind": "unclear", "outcome": "on_hold",
+            text = "A colleague will call you to take the remaining required details. Thank you."
+            phone.say(text)
+            return {"next": "human", "human_kind": "unclear", "outcome": "on_hold", "transcript": [{"agent": text}],
                     "reason": f"Still unclear after {turns} questions: {missing(state, details)}"}
 
         said = state.get("prompt") or ask_for(state, details)

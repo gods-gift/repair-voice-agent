@@ -8,8 +8,8 @@ From `db/queries.sql`:
 | Joseph | 11-13 | George Thomas | held | Safety risk reported: "There is a burning smell coming from the microwave" |
 | Joseph | 16-18 | Fatima Khan | confirmed | Customer moved from 14-16 to 16-18 |
 | Ravi | 09-11 | Anita Rao | confirmed | Customer confirmed the booked time |
-| Ravi | 11-13 | Rohit Das | offered | Waiting since 21 Dec, matches the wanted time |
-| Ravi | 14-16 | Arjun Reddy | offered | Waiting since 23 Dec, any time is fine |
+| Ravi | 11-13 | Rohit Das | offered | Waiting since 23 Dec, matches the wanted time |
+| Ravi | 14-16 | Arjun Reddy | offered | Waiting since 25 Dec, any time is fine |
 | Ravi | 16-18 | Vikram Singh | confirmed | Asked not to be called again, but had confirmed the visit |
 | Salma | 09-11 | Suresh Patil | confirmed | Customer confirmed the booked time |
 | Salma | 11-13 | Karan Mehta | held | Still unclear after 4 questions: slot |
@@ -29,9 +29,9 @@ From `db/queries.sql`:
 | V8 | keep on schedule | Customer confirmed the booked time |
 | V9 | keep on schedule | Asked not to be called again, but had confirmed the visit |
 | V10 | slot freed | Customer pressed 2 |
-| W1 | offered 11-13 with T1 | Waiting since 21 Dec, matches the wanted time |
+| W1 | offered 11-13 with T1 | Waiting since 23 Dec, matches the wanted time |
 | W2 | sent to human | Safety risk: "Sparks when switched on" |
-| W3 | offered 14-16 with T1 | Waiting since 23 Dec, any time is fine |
+| W3 | offered 14-16 with T1 | Waiting since 25 Dec, any time is fine |
 | W4 | stays on waiting list | No free slot at 09-11 |
 
 # Sent to a human

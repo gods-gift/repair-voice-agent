@@ -49,6 +49,7 @@ Extracted JSON: `{}`
 - **Customer:** I am not sure about the time
 - **Agent:** No problem. Would you like another time tomorrow (11 am to 1 pm, 2 to 4 pm, 4 to 6 pm), or shall I cancel?
 - **Customer:** Not sure, you decide
+- **Agent:** A colleague will call you to take the remaining required details. Thank you.
 
 Extracted JSON: `{"problem": "Geysir is not heating", "landmark": "opposite the post office"}`
 
